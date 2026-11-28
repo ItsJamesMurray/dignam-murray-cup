@@ -36,7 +36,7 @@ export async function onRequestGet({ request, env }) {
 <meta name="robots" content="noindex"><title>RSVPs | Dignam Murray Cup</title><link rel="stylesheet" href="/styles.css">
 <style>table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.wrap{overflow-x:auto}</style></head>
 <body><main class="page-head"><h1>RSVPs</h1>
-<ul class="chips"><li>${rows.length} households</li><li>${yes.length} coming</li><li>${dinnerTotal} people</li><li>${golferTotal} of 24 golf spots</li></ul>
+<ul class="chips"><li>${rows.length} households</li><li>${yes.length} coming</li><li>${dinnerTotal} people</li><li>${golferTotal} golfing</li></ul>
 <p><a class="textlink" href="?key=${encodeURIComponent(env.ADMIN_KEY)}&format=csv">Download CSV</a></p>
 <div class="wrap"><table><thead><tr>${cols.map((c) => `<th>${c}</th>`).join('')}</tr></thead><tbody>
 ${rows.map((r) => `<tr>${cols.map((c) => `<td>${esc(r[c])}</td>`).join('')}</tr>`).join('')}
