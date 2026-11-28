@@ -17,6 +17,12 @@ export async function onRequest(context) {
   const { request, env, next } = context;
   const url = new URL(request.url);
 
+  // www is the main address; send the bare domain there.
+  if (url.hostname === 'dignam-murray.com') {
+    url.hostname = 'www.dignam-murray.com';
+    return Response.redirect(url.toString(), 301);
+  }
+
   if (PUBLIC_PATHS.has(url.pathname)) return next();
 
   if (!env.SITE_PASSWORD || !env.AUTH_SALT) {
