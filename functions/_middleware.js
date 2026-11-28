@@ -1,5 +1,5 @@
 // Family password gate. Every request needs the auth cookie except the login page and what it loads.
-const PUBLIC_PATHS = new Set(['/login', '/login.html', '/api/login', '/styles.css', '/img/hero-sunrise.jpg', '/img/mark.svg', '/favicon.svg']);
+const PUBLIC_PATHS = new Set(['/login', '/login.html', '/api/login', '/styles.css', '/img/hero-sunrise.jpg', '/img/og.jpg', '/img/mark.svg', '/favicon.svg']);
 
 export async function authToken(env) {
   const data = new TextEncoder().encode(`${env.SITE_PASSWORD}:${env.AUTH_SALT}`);
