@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2027 Cup | Dignam Murray Cup</title>
+<meta name="description" content="Schedule, venue, travel and RSVP for the 2027 Dignam Murray Cup in Leawood, Kansas, July 23 to 25.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav nav--solid">
+  <a class="brand" href="index.html">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand-text"><span class="brand-name">Dignam Murray Cup</span><span class="brand-sub">The family golf tournament</span></span>
+  </a>
+  <nav aria-label="Site">
+    <a href="2027.html" aria-current="page">2027</a>
+    <a href="history.html">History</a>
+    <a href="photos.html">Photos</a>
+    <a href="merch.html">Merch</a>
+    <a class="nav-cta" href="#rsvp">RSVP</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <h1>The 2027 Cup</h1>
+    <p class="lede">Our turn to host. Come to Kansas for the weekend, golf poorly on Saturday, and watch somebody try to get a gold fire hydrant through airport security.</p>
+    <ul class="chips">
+      <li>July 23 to 25, 2027</li>
+      <li>Kansas</li>
+      <li>Bring the full fam</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <div class="panel panel-sky split">
+      <div>
+        <h2>The weekend</h2>
+        <p class="intro">Golfing? Tell James by the end of January so he can lock in tee times. There's room for 24.</p>
+      </div>
+      <ol class="sheet">
+        <li><time>Fri 7/23</time><div><strong>Fly in, welcome drinks</strong><span class="sub">For whoever's in town. Details to follow.</span></div></li>
+        <li><time>Sat 7/24</time><div><strong>Golf</strong><span class="sub">Saturday morning, tentatively at St. Andrews in Overland Park. Tee times to come.</span></div></li>
+        <li><time>Sat 7/24</time><div><strong>Awards and food</strong><span class="sub">At James's place after golf. Golfers, families, everyone. The Cup goes home with someone new.</span></div></li>
+        <li><time>Sun 7/25</time><div><strong>Head home</strong><span class="sub">Safe travels. Bring the Cup back in one piece next time.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="panel panel-sage split">
+      <div>
+        <h2>Where</h2>
+        <p class="intro">Everything's close to James's place in Leawood.</p>
+      </div>
+      <div class="venues">
+        <div class="venue">
+          <span class="field-label">Golf</span>
+          <h3>St. Andrews Golf Club</h3>
+          <p>Tentatively. Overland Park. Cost to come.</p>
+        </div>
+        <div class="venue">
+          <span class="field-label">Friday night</span>
+          <h3>Welcome drinks</h3>
+          <p>The night everyone flies in. Details to follow.</p>
+        </div>
+        <div class="venue">
+          <span class="field-label">Flying in</span>
+          <h3>Kansas City (MCI)</h3>
+          <p>About 40 minutes to home base by car. Plan on a rental or a ride.</p>
+        </div>
+        <div class="venue">
+          <span class="field-label">Staying</span>
+          <h3>Hampton Inn &amp; Suites Overland Park South</h3>
+          <p>135th and 69 Highway, about 10 minutes from both James's place and the course. Free breakfast and an indoor pool.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="rsvp">
+    <div class="panel panel-forest split">
+      <div>
+        <h2>RSVP</h2>
+        <p class="intro">One person fills this out for the whole family. Golfers, get it in by the end of January. Rather just text or email James? That works too.</p>
+      </div>
+
+      <div>
+        <form class="form" id="rsvp-form" novalidate>
+          <div class="form-row">
+            <div>
+              <label for="name">Your name</label>
+              <input class="input" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="contact">Phone or email</label>
+              <input class="input" id="contact" name="contact" autocomplete="email" required>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Are you coming?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="attending" value="yes" checked><span>Yes, count us in</span></label>
+              <label class="choice"><input type="radio" name="attending" value="maybe"><span>Maybe</span></label>
+              <label class="choice"><input type="radio" name="attending" value="no"><span>Can't make it</span></label>
+            </div>
+          </fieldset>
+
+          <div class="form-row">
+            <div>
+              <label for="golfers">How many golfing?</label>
+              <input class="input" id="golfers" name="golfers" type="number" min="0" max="20" inputmode="numeric" value="0">
+            </div>
+            <div>
+              <label for="dinner">How many of you are coming?</label>
+              <input class="input" id="dinner" name="dinner" type="number" min="0" max="20" inputmode="numeric" value="1">
+              <p class="hint">Include kids.</p>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>In town Friday night?</legend>
+            <div class="choices">
+              <label class="choice"><input type="radio" name="friday" value="yes"><span>Yes</span></label>
+              <label class="choice"><input type="radio" name="friday" value="no" checked><span>No</span></label>
+              <label class="choice"><input type="radio" name="friday" value="unsure"><span>Not sure yet</span></label>
+            </div>
+          </fieldset>
+
+          <div>
+            <label for="notes">Anything else</label>
+            <textarea class="input" id="notes" name="notes" placeholder="Dietary needs, only coming for part of the weekend, anything else we should know"></textarea>
+          </div>
+
+          <button class="cta" type="submit">Send RSVP <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></button>
+          <p class="form-msg" id="rsvp-msg" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="done" id="rsvp-done" hidden>
+          <h3>You're on the list.</h3>
+          <p>James has your RSVP. If plans change, send the form again with the same name.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-mark">Dignam Murray Cup</p>
+  <div class="footer-row">
+    <span>Next one: July 23 to 25, 2027, Leawood, Kansas</span>
+    <span>Hosted by James. Questions? Text him.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var form = document.getElementById('rsvp-form');
+  var msg = document.getElementById('rsvp-msg');
+  var done = document.getElementById('rsvp-done');
+  var button = form.querySelector('button');
+
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    var data = Object.fromEntries(new FormData(form));
+    if (!data.name.trim() || !data.contact.trim()) {
+      msg.className = 'form-msg error';
+      msg.textContent = 'Add your name and a phone number or email so James can reach you.';
+      return;
+    }
+    button.disabled = true;
+    msg.className = 'form-msg';
+    msg.textContent = 'Sending...';
+    try {
+      var res = await fetch('/api/rsvp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data)
+      });
+      if (!res.ok) throw new Error(res.status);
+      form.hidden = true;
+      done.hidden = false;
+    } catch (err) {
+      msg.className = 'form-msg error';
+      msg.textContent = "Your RSVP didn't send. Check your connection and try again, or text James.";
+      button.disabled = false;
+    }
+  });
+})();
+</script>
+
+</body>
+</html>

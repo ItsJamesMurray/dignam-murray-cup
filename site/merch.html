@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merch | Dignam Murray Cup</title>
+<meta name="description" content="Dignam Murray Cup polos, hats and koozies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav nav--solid">
+  <a class="brand" href="index.html">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand-text"><span class="brand-name">Dignam Murray Cup</span><span class="brand-sub">The family golf tournament</span></span>
+  </a>
+  <nav aria-label="Site">
+    <a href="2027.html">2027</a>
+    <a href="history.html">History</a>
+    <a href="photos.html">Photos</a>
+    <a href="merch.html" aria-current="page">Merch</a>
+    <a class="nav-cta" href="2027.html#rsvp">RSVP</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <h1>Merch</h1>
+    <p class="lede">A little thank-you for making the trip. Cup gear for the whole family.</p>
+  </section>
+
+  <section class="products">
+    <article class="product panel-sky">
+      <div class="product-photo">
+        <img id="polo-img" src="img/merch-polo-green.jpg" alt="Forest green polo with the lime trophy logo embroidered on the left chest" width="928" height="1152">
+      </div>
+      <div class="product-body">
+        <span class="tag">Apparel</span>
+        <h2>The Cup Polo</h2>
+        <p>A golf polo with the trophy stitched on the chest. Light enough for July in Kansas.</p>
+
+        <fieldset class="swatches">
+          <legend>Color: <span id="polo-color">Forest</span></legend>
+          <div class="swatch-row">
+            <label class="swatch"><input type="radio" name="polo" value="green" checked data-img="img/merch-polo-green.jpg" data-name="Forest" data-alt="Forest green polo with the lime trophy logo embroidered on the left chest"><span style="--c: #0D2A1C;"></span></label>
+            <label class="swatch"><input type="radio" name="polo" value="white" data-img="img/merch-polo-white.jpg" data-name="White" data-alt="White polo with the forest green trophy logo embroidered on the left chest"><span style="--c: #FFFFFF;"></span></label>
+          </div>
+        </fieldset>
+
+        <ul class="chips">
+          <li>Sizes S to 3XL</li>
+          <li>Embroidered logo</li>        </ul>
+      </div>
+    </article>
+
+    <article class="product panel-paper">
+      <div class="product-photo">
+        <img src="img/merch-hat.jpg" alt="Forest green golf cap with the lime trophy logo embroidered on the front" width="928" height="1152" loading="lazy">
+      </div>
+      <div class="product-body">
+        <span class="tag">Apparel</span>
+        <h2>The Cup Hat</h2>
+        <p>A soft forest green cap with the trophy on the front in lime.</p>
+        <ul class="chips">
+          <li>Forest</li>
+          <li>One size, adjustable</li>
+          <li>Embroidered logo</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="product panel-sage">
+      <div class="product-photo">
+        <img src="img/merch-koozie.jpg" alt="Lime koozie printed with the trophy logo and DIGNAM MURRAY CUP, on a golf cart rail" width="928" height="1152" loading="lazy">
+      </div>
+      <div class="product-body">
+        <span class="tag">Accessories</span>
+        <h2>The Cup Koozie</h2>
+        <p>Lime, with the trophy and the name on it. Fits a regular can.</p>
+        <ul class="chips">
+          <li>Lime</li>
+          <li>12 oz can</li>
+          <li>Collapsible</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="section">
+    <div class="panel panel-forest merch-note">
+      <h2>Ordering</h2>
+      <p class="intro">Still working out the details. James will send around prices and sizes before the Cup.</p>
+      <a class="btn" href="2027.html#rsvp">RSVP for 2027 <span class="btn-arrow" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-mark">Dignam Murray Cup</p>
+  <div class="footer-row">
+    <span>Next one: July 23 to 25, 2027, Kansas</span>
+    <span>Hosted by James. Questions? Text him.</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('input[name="polo"]').forEach(function (input) {
+    input.addEventListener('change', function () {
+      var img = document.getElementById('polo-img');
+      img.src = input.dataset.img;
+      img.alt = input.dataset.alt;
+      document.getElementById('polo-color').textContent = input.dataset.name;
+    });
+  });
+</script>
+
+</body>
+</html>

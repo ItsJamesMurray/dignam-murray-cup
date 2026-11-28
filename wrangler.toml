@@ -1,0 +1,9 @@
+name = "dignam-murray-cup"
+pages_build_output_dir = "site"
+compatibility_date = "2026-10-01"
+
+# Secrets (set with `npx wrangler pages secret put NAME`): SITE_PASSWORD, AUTH_SALT, ADMIN_KEY
+
+[[kv_namespaces]]
+binding = "RSVPS"
+id = "179c34712ee24f0fb746c5e787539132"
